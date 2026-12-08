@@ -36,6 +36,7 @@ These is leetcode problem 50.
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0131-palindrome-partitioning](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0131-palindrome-partitioning) |
 | [0345-reverse-vowels-of-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0443-string-compression) |
 | [1108-defanging-an-ip-address](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/1108-defanging-an-ip-address) |
@@ -179,6 +180,7 @@ These is leetcode problem 50.
 | [0141-linked-list-cycle](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0645-set-mismatch) |
@@ -350,4 +352,12 @@ These is leetcode problem 50.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0011-container-with-most-water) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
