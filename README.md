@@ -309,6 +309,7 @@ These is leetcode problem 50.
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0572-subtree-of-another-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0572-subtree-of-another-tree) |
 | [2596-check-knight-tour-configuration](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
@@ -339,6 +340,7 @@ These is leetcode problem 50.
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0572-subtree-of-another-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0572-subtree-of-another-tree) |
 ## Z Algorithm
 |  |
 | ------- |
@@ -377,4 +379,16 @@ These is leetcode problem 50.
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0239-sliding-window-maximum) |
+## Tree
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0572-subtree-of-another-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0572-subtree-of-another-tree) |
+## Hash Function
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
