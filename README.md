@@ -14,6 +14,7 @@ These is leetcode problem 50.
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0042-trapping-rain-water) |
+| [0061-rotate-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0141-linked-list-cycle) |
@@ -206,6 +207,7 @@ These is leetcode problem 50.
 | [0002-add-two-numbers](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0025-reverse-nodes-in-k-group](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0025-reverse-nodes-in-k-group) |
+| [0061-rotate-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0206-reverse-linked-list) |
