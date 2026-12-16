@@ -209,6 +209,7 @@ These is leetcode problem 50.
 | [0019-remove-nth-node-from-end-of-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0025-reverse-nodes-in-k-group](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0061-rotate-list) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0142-linked-list-cycle-ii) |
