@@ -20,6 +20,7 @@ These is leetcode problem 50.
 | [0088-merge-sorted-array](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0148-sort-list) |
 | [0283-move-zeroes](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0287-find-the-duplicate-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0345-reverse-vowels-of-a-string) |
@@ -145,6 +146,7 @@ These is leetcode problem 50.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0148-sort-list) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0240-search-a-2d-matrix-ii) |
 ## Matrix
 |  |
@@ -196,6 +198,7 @@ These is leetcode problem 50.
 | [0018-4sum](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0148-sort-list) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0414-third-maximum-number) |
 | [0645-set-mismatch](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0645-set-mismatch) |
@@ -213,6 +216,7 @@ These is leetcode problem 50.
 | [0086-partition-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
@@ -404,4 +408,8 @@ These is leetcode problem 50.
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0543-diameter-of-binary-tree) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
