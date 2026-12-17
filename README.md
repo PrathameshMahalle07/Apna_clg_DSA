@@ -168,6 +168,7 @@ These is leetcode problem 50.
 | [0059-spiral-matrix-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0412-fizz-buzz) |
+| [2181-merge-nodes-in-between-zeros](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2596-check-knight-tour-configuration](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/2596-check-knight-tour-configuration) |
 ## Trie
 |  |
@@ -220,6 +221,7 @@ These is leetcode problem 50.
 | [0206-reverse-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [2181-merge-nodes-in-between-zeros](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Recursion
 |  |
 | ------- |
