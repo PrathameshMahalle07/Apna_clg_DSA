@@ -30,6 +30,7 @@ These is leetcode problem 50.
 | [0922-sort-array-by-parity-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1768-merge-strings-alternately](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/1768-merge-strings-alternately) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## String
 |  |
 | ------- |
@@ -221,6 +222,7 @@ These is leetcode problem 50.
 | [0206-reverse-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Recursion
 |  |
