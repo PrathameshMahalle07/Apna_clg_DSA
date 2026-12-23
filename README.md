@@ -333,6 +333,7 @@ These is leetcode problem 50.
 |  |
 | ------- |
 | [0079-word-search](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0079-word-search) |
+| [0094-binary-tree-inorder-traversal](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0572-subtree-of-another-tree) |
@@ -346,6 +347,7 @@ These is leetcode problem 50.
 | ------- |
 | [0020-valid-parentheses](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0042-trapping-rain-water) |
+| [0094-binary-tree-inorder-traversal](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0503-next-greater-element-ii) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/1019-next-greater-node-in-linked-list) |
@@ -410,11 +412,13 @@ These is leetcode problem 50.
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0572-subtree-of-another-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0572-subtree-of-another-tree) |
 ## Hash Function
