@@ -39,6 +39,7 @@ These is leetcode problem 50.
 | [0014-longest-common-prefix](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0079-word-search](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0131-palindrome-partitioning) |
 | [0345-reverse-vowels-of-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0387-first-unique-character-in-a-string) |
@@ -70,6 +71,7 @@ These is leetcode problem 50.
 | [0074-search-a-2d-matrix](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0088-merge-sorted-array) |
 | [0134-gas-station](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0134-gas-station) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -160,6 +162,7 @@ These is leetcode problem 50.
 | [0054-spiral-matrix](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [2596-check-knight-tour-configuration](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/2596-check-knight-tour-configuration) |
 ## Ternary Search
@@ -293,6 +296,7 @@ These is leetcode problem 50.
 | [0051-n-queens](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0131-palindrome-partitioning) |
 ## Algorithm X
 |  |
@@ -328,6 +332,7 @@ These is leetcode problem 50.
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0079-word-search) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0572-subtree-of-another-tree) |
