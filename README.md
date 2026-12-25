@@ -87,6 +87,7 @@ These is leetcode problem 50.
 | [0287-find-the-duplicate-number](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0287-find-the-duplicate-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0414-third-maximum-number) |
+| [0419-battleships-in-a-board](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0419-battleships-in-a-board) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0496-next-greater-element-i) |
@@ -168,6 +169,7 @@ These is leetcode problem 50.
 | [0074-search-a-2d-matrix](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0419-battleships-in-a-board](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0419-battleships-in-a-board) |
 | [2596-check-knight-tour-configuration](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/2596-check-knight-tour-configuration) |
 ## Ternary Search
 |  |
@@ -341,6 +343,7 @@ These is leetcode problem 50.
 | ------- |
 | [0079-word-search](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0419-battleships-in-a-board](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0419-battleships-in-a-board) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0572-subtree-of-another-tree) |
