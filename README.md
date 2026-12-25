@@ -63,6 +63,7 @@ These is leetcode problem 50.
 | [0031-next-permutation](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0035-search-insert-position) |
+| [0036-valid-sudoku](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0042-trapping-rain-water) |
@@ -160,6 +161,7 @@ These is leetcode problem 50.
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0059-spiral-matrix-ii) |
@@ -193,6 +195,7 @@ These is leetcode problem 50.
 | ------- |
 | [0001-two-sum](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0013-roman-to-integer) |
+| [0036-valid-sudoku](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0037-sudoku-solver) |
 | [0141-linked-list-cycle](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0142-linked-list-cycle-ii) |
