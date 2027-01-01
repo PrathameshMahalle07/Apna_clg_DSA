@@ -93,6 +93,7 @@ These is leetcode problem 50.
 | [0496-next-greater-element-i](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0540-single-element-in-a-sorted-array) |
+| [0641-design-circular-deque](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0641-design-circular-deque) |
 | [0645-set-mismatch](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0645-set-mismatch) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0905-sort-array-by-parity](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0905-sort-array-by-parity) |
@@ -238,6 +239,7 @@ These is leetcode problem 50.
 | [0206-reverse-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0641-design-circular-deque](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0641-design-circular-deque) |
 | [1019-next-greater-node-in-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/2181-merge-nodes-in-between-zeros) |
@@ -403,6 +405,7 @@ These is leetcode problem 50.
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0641-design-circular-deque](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0641-design-circular-deque) |
 ## Counting
 |  |
 | ------- |
@@ -443,4 +446,8 @@ These is leetcode problem 50.
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0148-sort-list) |
+## Design
+|  |
+| ------- |
+| [0641-design-circular-deque](https://github.com/PrathameshMahalle07/Apna_clg_DSA/tree/master/0641-design-circular-deque) |
 <!---LeetCode Topics End-->
