@@ -1,3 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;
+
 class MyCircularDeque {
     vector<int> q;
     int front, rear, count, capacity;
@@ -12,77 +15,55 @@ public:
     }
 
     bool insertFront(int value) {
-        if (isFull()) {
-            return false;
-        }
+        if (isFull()) return false;
 
         if (isEmpty()) {
             front = rear = 0;
-        }
-        else {
+        } else {
             front = (front - 1 + capacity) % capacity;
         }
 
         q[front] = value;
         count++;
-
         return true;
     }
 
     bool insertLast(int value) {
-        if (isFull()) {
-            return false;
-        }
+        if (isFull()) return false;
 
         if (isEmpty()) {
             front = rear = 0;
-        }
-        else {
+        } else {
             rear = (rear + 1) % capacity;
         }
 
         q[rear] = value;
         count++;
-
         return true;
     }
 
     bool deleteFront() {
-        if (isEmpty()) {
-            return false;
-        }
+        if (isEmpty()) return false;
 
         front = (front + 1) % capacity;
         count--;
-
         return true;
     }
 
     bool deleteLast() {
-        if (isEmpty()) {
-            return false;
-        }
+        if (isEmpty()) return false;
 
         rear = (rear - 1 + capacity) % capacity;
         count--;
-
         return true;
     }
 
     int getFront() {
-        if (isEmpty()) {
-            return -1;
-        }
-
-        return q[front];
+        return isEmpty() ? -1 : q[front];
     }
 
     int getRear() {
-        if (isEmpty()) {
-            return -1;
-        }
-
-        return q[rear];
+        return isEmpty() ? -1 : q[rear];
     }
 
     bool isEmpty() {
